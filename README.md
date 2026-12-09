@@ -116,26 +116,38 @@ eight.
 
 ## What it costs
 
-Between about $10 and $27 a month. SEC filings are free and public. The money goes
-to three things:
+About $13 to $21 a month, measured from real usage over three weeks of normal
+running (14 October to 3 November 2026), with every web search counted at the paid
+rate:
 
-| | Quiet month | Busy month |
+| | Low | High |
 |---|---|---|
-| Server (Oracle Cloud) | $4.50 | $4.50 |
-| Web search (Tavily) | $0 | $12 |
-| Model that judges each company (OpenRouter) | $5 | $10 |
-| **Total** | **about $10** | **about $27** |
+| Server (Oracle Cloud) | $4.54 | $4.54 |
+| Model that judges each company (OpenRouter) | $4.85 | $8.92 |
+| Web search (Tavily) | $3.37 | $7.12 |
+| **Total** | **$12.76** | **$20.58** |
 
-The server costs the same every month. The other two go up and down with how many
-new companies show up. Tavily gives 1,000 searches a month for free and charges about
-a cent for each one after that, so a quiet month costs nothing there. Running the
-radar from the website on top of the daily schedule adds to both.
+How the numbers are worked out:
+
+- **Server:** a fixed price, whatever the usage. This is the full November bill.
+- **Model:** $20.17 spent over 6,083 judgements, so about a third of a cent each.
+  A company is judged once for every domain, which came to 67 judgements a day in
+  the quietest week and 124 in the busiest. Over a month of weekdays that is 1,463
+  to 2,691 judgements.
+- **Web search:** one search per new company, at $0.008 each. That was 19 a day in
+  the quietest week and 41 in the busiest, or 421 to 890 a month. A company found
+  for one domain is not searched again for another.
+
+The busy week came right after a backlog catch up, so the high end is a bad month,
+not a normal one.
 
 Catching up a backlog costs more, once: judging a thousand companies across five
 domains is roughly $10 on a cheap model and $50 on a strong one.
 
 If OpenRouter runs out of credit, judging stops but the daily run and the emails
-keep going, so it can look fine while nothing new gets judged. Keep some credit on it.
+keep going, so it can look fine while nothing new gets judged. It also costs more:
+a company that could not be judged is tried again the next day and searched again,
+so web search spending climbs while nothing gets done. Keep some credit on it.
 
 It runs on a small cloud server on a schedule. Nothing has to be open and nothing
 has to be running. The site sits at a fixed address, open for anyone to read, and
