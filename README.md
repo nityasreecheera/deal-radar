@@ -116,10 +116,26 @@ eight.
 
 ## What it costs
 
-A few dollars a month. SEC filings are free and public. The model that reads each
-company costs a couple of dollars at this volume, web search a little more, and the
-server about five. Catching up a backlog costs more: judging a thousand companies
-across five domains is roughly $10 on a cheap model and $50 on a strong one.
+Between about $10 and $27 a month. SEC filings are free and public. The money goes
+to three things:
+
+| | Quiet month | Busy month |
+|---|---|---|
+| Server (Oracle Cloud) | $4.50 | $4.50 |
+| Web search (Tavily) | $0 | $12 |
+| Model that judges each company (OpenRouter) | $5 | $10 |
+| **Total** | **about $10** | **about $27** |
+
+The server costs the same every month. The other two go up and down with how many
+new companies show up. Tavily gives 1,000 searches a month for free and charges about
+a cent for each one after that, so a quiet month costs nothing there. Running the
+radar from the website on top of the daily schedule adds to both.
+
+Catching up a backlog costs more, once: judging a thousand companies across five
+domains is roughly $10 on a cheap model and $50 on a strong one.
+
+If OpenRouter runs out of credit, judging stops but the daily run and the emails
+keep going, so it can look fine while nothing new gets judged. Keep some credit on it.
 
 It runs on a small cloud server on a schedule. Nothing has to be open and nothing
 has to be running. The site sits at a fixed address, open for anyone to read, and
